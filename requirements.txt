@@ -1,0 +1,4 @@
+# Core dependencies for loading and evaluating MM-IssueLoc.
+datasets>=2.14
+huggingface_hub>=0.20
+pillow>=9.0

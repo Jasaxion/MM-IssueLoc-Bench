@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use MM-IssueLoc, please cite the paper below."
+title: "MM-IssueLoc: A Controlled Benchmark for Evaluating Visual Evidence in Multimodal Repository-Level Issue Localization"
+authors:
+  - family-names: Zhan
+    given-names: Shaoxiong
+  - family-names: Hu
+    given-names: Shi
+  - family-names: Feng
+    given-names: Boyu
+  - family-names: Lin
+    given-names: Hai
+  - family-names: Gong
+    given-names: Andrew
+  - family-names: Zhou
+    given-names: Zhengda
+  - family-names: Zhou
+    given-names: Jiaying
+  - family-names: Hou
+    given-names: Yunyun
+  - family-names: Su
+    given-names: Hao
+  - family-names: Zheng
+    given-names: Hai-Tao
+year: 2026
+license: MIT
+url: "https://github.com/Jasaxion/MM-IssueLoc-Bench"
+repository-artifact: "https://huggingface.co/datasets/Jasaxion/MM-IssueLocBench"
+preferred-citation:
+  type: article
+  title: "MM-IssueLoc: A Controlled Benchmark for Evaluating Visual Evidence in Multimodal Repository-Level Issue Localization"
+  authors:
+    - family-names: Zhan
+      given-names: Shaoxiong
+    - family-names: Hu
+      given-names: Shi
+    - family-names: Feng
+      given-names: Boyu
+    - family-names: Lin
+      given-names: Hai
+    - family-names: Gong
+      given-names: Andrew
+    - family-names: Zhou
+      given-names: Zhengda
+    - family-names: Zhou
+      given-names: Jiaying
+    - family-names: Hou
+      given-names: Yunyun
+    - family-names: Su
+      given-names: Hao
+    - family-names: Zheng
+      given-names: Hai-Tao
+  year: 2026
+  journal: "arXiv preprint arXiv:2607.15205"
+  url: "https://arxiv.org/abs/2607.15205"
