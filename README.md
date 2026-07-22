@@ -6,6 +6,8 @@
 
 > **MM-IssueLoc** isolates the role of *visual evidence* (screenshots, error dialogs, rendered UI, logs) in repository-level issue localization, retrieving the files / functions that must change, decoupled from patch synthesis. The benchmark has **652** issue–PR instances across **23** languages, with file-level gold labels for all and function-level for 343, plus per-image annotations for 7 evidence categories and 4 relevance levels.
 
+![MM-IssueLoc dataset dashboard](docs/dataset-dashboard.png)
+
 ## Install
 
 ```bash
